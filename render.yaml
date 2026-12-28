@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: dibs-life-os-reminders
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: ALLOWED_ORIGIN
+        value: https://callee400me-alt.github.io
+      - key: TZ
+        value: Africa/Casablanca
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_WHATSAPP_FROM
+        sync: false
