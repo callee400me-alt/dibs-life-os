@@ -1,4 +1,4 @@
-const CACHE = 'lifeos-v2';
+const CACHE = 'lifeos-v3';
 const BASE = new URL('./', self.location).href;
 const FILES = [
   BASE,
